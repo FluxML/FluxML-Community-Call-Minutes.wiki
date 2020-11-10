@@ -1,1 +1,1 @@
-Welcome to the ML-Coordination-Tracker wiki!
+Welcome to the ML Community Team Design Wiki! This document outlines the team's thought process and decisions as part of the design of the Julia ML Ecosystem (including FastAI.jl).
